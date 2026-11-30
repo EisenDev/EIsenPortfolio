@@ -131,7 +131,7 @@ export const profileData = {
         ],
       },
       {
-        role: "Full-Stack, QA & Automation Developer",
+        role: "Full-Stack, QA & Automation Developer (OJT)",
         company: "Infosoft (Mini Clean Business Solutions)",
         period: "Apr – Jul 2026",
         description:

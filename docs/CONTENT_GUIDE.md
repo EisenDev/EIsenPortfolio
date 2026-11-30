@@ -45,7 +45,7 @@ This document provides guidelines and placeholders for all copy and content with
 
 ### 4. Experience
 - **Active Current Role:** Senior Developer: AI, Full-Stack & QA Lead (Founding Developer) at Old World Stone Imports USA (OWSI) & Gemstone Development LLC, Sep 2026 – Present. Location: Philippines · Remote for Utah-based companies.
-- **Prior roles:** Full-Stack, QA & Automation Developer at Infosoft (Apr – Jul 2026); AI Application & Software Testing Developer, Freelancer (2024 – 2026). Job titles must match the resume exactly.
+- **Prior roles:** Full-Stack, QA & Automation Developer (OJT) at Infosoft (Apr – Jul 2026); AI Application & Software Testing Developer, Freelancer (2024 – 2026). Job titles must match the resume exactly.
 - **Rules:** Keep roles grounded and execution-focused. Role labels must match commit history (Lead Developer / Contributor), never "Sole Developer". "Coding since 2021" lives in About, not as a job entry.
 
 ### 5. AI Application Development

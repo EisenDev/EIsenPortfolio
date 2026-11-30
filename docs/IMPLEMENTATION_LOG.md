@@ -310,3 +310,10 @@ This log tracks major implementation milestones and content updates for the my-p
 ### Verification
 - `npm run lint` - passed
 - `npm run build` - passed
+
+## [2026-12-01] - Resume Header and OJT Label
+### Completed
+- Removed "Senior" from the resume headline (now `FULL-STACK DEVELOPER | AI ENGINEER | QA & TEST AUTOMATION`), so it no longer clashes with "Graduated June 2026".
+- Labeled the Infosoft entry as OJT on the site and resume: "Full-Stack, QA & Automation Developer (OJT)".
+- Kept Hono, which is verified in the EisenDev/IRIS-TS, KAIROS, portfolio, and Verity repos.
+- Resume PDF regenerated (Final y: 36.8).

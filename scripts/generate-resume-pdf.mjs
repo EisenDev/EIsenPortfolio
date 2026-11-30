@@ -187,7 +187,7 @@ function sectionTitle(x, y, value) {
 
 const resume = {
   name: "ARJAY ESCABAS",
-  headline: "SENIOR FULL-STACK DEVELOPER  |  AI ENGINEER  |  QA & TEST AUTOMATION",
+  headline: "FULL-STACK DEVELOPER  |  AI ENGINEER  |  QA & TEST AUTOMATION",
   contactItems: [
     { icon: "phone", text: "+63 956 948 3717" },
     { icon: "mail", text: "arjayescabas102@gmail.com" },
@@ -216,7 +216,7 @@ const resume = {
       ],
     },
     {
-      title: "Full-Stack, QA & Automation Developer",
+      title: "Full-Stack, QA & Automation Developer (OJT)",
       company: "Infosoft (Mini Clean Business Solutions)",
       period: "Apr – Jul 2026",
       bullets: [

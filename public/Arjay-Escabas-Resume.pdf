@@ -15,10 +15,10 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<< /Length 12577 >>
+<< /Length 12578 >>
 stream
 BT /F2 20 Tf 0.09 0.13 0.20 rg 1 0 0 1 208.88 806.00 Tm (ARJAY ESCABAS) Tj ET
-BT /F2 8.8 Tf 0.72 0.61 0.37 rg 1 0 0 1 121.11 792.50 Tm (SENIOR FULL-STACK DEVELOPER  |  AI ENGINEER  |  QA & TEST AUTOMATION) Tj ET
+BT /F2 8.8 Tf 0.72 0.61 0.37 rg 1 0 0 1 139.40 792.50 Tm (FULL-STACK DEVELOPER  |  AI ENGINEER  |  QA & TEST AUTOMATION) Tj ET
 0.33 0.38 0.45 RG 0.9 w 23.12 779.00 m 25.12 783.00 l S
 0.33 0.38 0.45 RG 0.9 w 25.12 783.00 m 28.12 780.00 l S
 0.33 0.38 0.45 RG 0.9 w 28.12 780.00 m 30.12 782.00 l S
@@ -79,7 +79,7 @@ BT /F1 8.6 Tf 0.17 0.20 0.24 rg 1 0 0 1 44.00 484.30 Tm (agent, and used multi-a
 BT /F2 8.6 Tf 0.72 0.61 0.37 rg 1 0 0 1 34.00 473.30 Tm (\225) Tj ET
 BT /F1 8.6 Tf 0.17 0.20 0.24 rg 1 0 0 1 44.00 473.30 Tm (Wrote 30+ Playwright E2E suites, Vitest unit tests, and Supabase RLS security tests, and set up the Gemstone CI) Tj ET
 BT /F1 8.6 Tf 0.17 0.20 0.24 rg 1 0 0 1 44.00 462.30 Tm (pipeline \(format, lint, type checks, tests, and build on every pull request\).) Tj ET
-BT /F2 9.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 34.00 447.80 Tm (Full-Stack, QA & Automation Developer) Tj ET
+BT /F2 9.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 34.00 447.80 Tm (Full-Stack, QA & Automation Developer \(OJT\)) Tj ET
 BT /F2 8.6 Tf 0.33 0.38 0.45 rg 1 0 0 1 501.40 447.80 Tm (Apr \226 Jul 2026) Tj ET
 BT /F2 8.5 Tf 0.72 0.61 0.37 rg 1 0 0 1 34.00 436.80 Tm (Infosoft \(Mini Clean Business Solutions\)) Tj ET
 BT /F2 8.6 Tf 0.72 0.61 0.37 rg 1 0 0 1 34.00 426.80 Tm (\225) Tj ET
@@ -147,5 +147,5 @@ xref
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-13080
+13081
 %%EOF
