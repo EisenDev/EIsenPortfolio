@@ -58,12 +58,6 @@ export function ContactSection() {
               ))}
             </div>
           </div>
-          
-          <div className="mt-32 text-center border-t border-[#F6F3ED]/10 dark:border-[#111111]/5 pt-12">
-             <p className="text-[11px] font-medium tracking-[0.16em] text-[#F6F3ED]/35 dark:text-[#111111]/35">
-                &copy; 2026 {profileData.name} | AI Application Developer Portfolio
-             </p>
-          </div>
         </MotionWrapper>
       </Container>
     </section>

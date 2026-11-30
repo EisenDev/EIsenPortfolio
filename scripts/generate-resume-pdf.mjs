@@ -206,7 +206,7 @@ const resume = {
   ],
   experience: [
     {
-      title: "Senior Developer — AI, Full-Stack & QA Lead (Founding Developer)",
+      title: "Founding Developer — AI, Full-Stack & QA Lead",
       company: "Old World Stone Imports USA (OWSI) & Gemstone Development LLC — Philippines, remote for Utah-based companies",
       period: "Sep 2026 – Present",
       bullets: [

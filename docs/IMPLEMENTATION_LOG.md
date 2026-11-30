@@ -317,3 +317,9 @@ This log tracks major implementation milestones and content updates for the my-p
 - Labeled the Infosoft entry as OJT on the site and resume: "Full-Stack, QA & Automation Developer (OJT)".
 - Kept Hono, which is verified in the EisenDev/IRIS-TS, KAIROS, portfolio, and Verity repos.
 - Resume PDF regenerated (Final y: 36.8).
+
+## [2026-12-01] - Founding Developer Title and Footer Cleanup
+### Completed
+- OWSI role renamed from "Senior Developer" to "Founding Developer: AI, Full-Stack & QA Lead" on the site and "Founding Developer — AI, Full-Stack & QA Lead" on the resume, matching the actual title. No "Senior" remains in the site or resume.
+- Removed the duplicate copyright line from `ContactSection`. The site `Footer` keeps the only copyright line, which uses the current year.
+- Resume PDF regenerated (Final y: 36.8). Lint and build passed.

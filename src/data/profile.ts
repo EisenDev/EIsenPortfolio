@@ -96,7 +96,7 @@ export const profileData = {
       "Recent work centered on practical product building, AI workflows, automation systems, and clean implementation.",
     items: [
       {
-        role: "Senior Developer: AI, Full-Stack & QA Lead (Founding Developer)",
+        role: "Founding Developer: AI, Full-Stack & QA Lead",
         company: "Old World Stone Imports USA (OWSI) & Gemstone Development LLC",
         location: "Philippines · Remote for Utah-based companies",
         period: "Sep 2026 – Present",
