@@ -26,7 +26,7 @@ export function Footer() {
                  <ul className="flex flex-col gap-4 list-none p-0 m-0">
                     {[
                       { label: "About", href: "#about" },
-                      { label: "Expertise", href: "#skills" },
+                      { label: "Skills", href: "#skills" },
                       { label: "Experience", href: "#experience" },
                       { label: "Projects", href: "#projects" },
                     ].map((link) => (

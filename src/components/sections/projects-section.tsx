@@ -10,6 +10,13 @@ import { profileData } from "@/data/profile";
 import { ExternalLink, ArrowRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
+type Testimonial = { quote: string; author: string; title: string };
+
+// Optional per-project quote; rendered only when a project in profileData sets `testimonial`.
+function testimonialOf(project: object): Testimonial | undefined {
+  return (project as { testimonial?: Testimonial }).testimonial;
+}
+
 export function ProjectsSection() {
   const { projects } = profileData;
 
@@ -91,13 +98,13 @@ export function ProjectsSection() {
                       ))}
                     </ul>
 
-                    {"testimonial" in project && project.testimonial ? (
+                    {testimonialOf(project) ? (
                       <figure className="mb-10 border-l-2 border-accent/60 pl-5">
                         <blockquote className="text-base font-semibold text-foreground">
-                          &ldquo;{project.testimonial.quote}&rdquo;
+                          &ldquo;{testimonialOf(project)!.quote}&rdquo;
                         </blockquote>
                         <figcaption className="mt-2 text-xs text-muted">
-                          <span className="font-bold text-foreground/80">{project.testimonial.author}</span>, {project.testimonial.title}
+                          <span className="font-bold text-foreground/80">{testimonialOf(project)!.author}</span>, {testimonialOf(project)!.title}
                         </figcaption>
                       </figure>
                     ) : null}

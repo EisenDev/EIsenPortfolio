@@ -15,7 +15,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<< /Length 12483 >>
+<< /Length 12577 >>
 stream
 BT /F2 20 Tf 0.09 0.13 0.20 rg 1 0 0 1 208.88 806.00 Tm (ARJAY ESCABAS) Tj ET
 BT /F2 8.8 Tf 0.72 0.61 0.37 rg 1 0 0 1 121.11 792.50 Tm (SENIOR FULL-STACK DEVELOPER  |  AI ENGINEER  |  QA & TEST AUTOMATION) Tj ET
@@ -60,7 +60,7 @@ BT /F2 8.8 Tf 0.09 0.13 0.20 rg 1 0 0 1 34.00 626.40 Tm (Frontend & Web:) Tj ET
 BT /F1 8.6 Tf 0.17 0.20 0.24 rg 1 0 0 1 148.00 626.40 Tm (TypeScript, JavaScript, React 19, Next.js 16 \(App Router\), Vue 3, Tailwind CSS 4, Zustand,) Tj ET
 BT /F1 8.6 Tf 0.17 0.20 0.24 rg 1 0 0 1 148.00 615.40 Tm (TanStack Query, PWA) Tj ET
 BT /F2 8.8 Tf 0.09 0.13 0.20 rg 1 0 0 1 34.00 603.20 Tm (Backend & APIs:) Tj ET
-BT /F1 8.6 Tf 0.17 0.20 0.24 rg 1 0 0 1 148.00 603.20 Tm (Node.js, Python, FastAPI, Laravel, PHP, WordPress / WooCommerce, REST APIs, SSE /) Tj ET
+BT /F1 8.6 Tf 0.17 0.20 0.24 rg 1 0 0 1 148.00 603.20 Tm (Node.js, Python, FastAPI, Laravel, Hono, PHP, WordPress / WooCommerce, REST APIs, SSE /) Tj ET
 BT /F1 8.6 Tf 0.17 0.20 0.24 rg 1 0 0 1 148.00 592.20 Tm (WebSockets, Webhooks) Tj ET
 BT /F2 8.8 Tf 0.09 0.13 0.20 rg 1 0 0 1 34.00 580.00 Tm (Data, Cloud & DevOps:) Tj ET
 BT /F1 8.6 Tf 0.17 0.20 0.24 rg 1 0 0 1 148.00 580.00 Tm (PostgreSQL, Supabase \(Auth, RLS, Storage\), Prisma, Redis, AWS S3, Cloudflare R2, Docker,) Tj ET
@@ -86,7 +86,7 @@ BT /F2 8.6 Tf 0.72 0.61 0.37 rg 1 0 0 1 34.00 426.80 Tm (\225) Tj ET
 BT /F1 8.6 Tf 0.17 0.20 0.24 rg 1 0 0 1 44.00 426.80 Tm (Built web apps, REST APIs, and SQL migration pipelines with staging-first validation, data integrity checks,) Tj ET
 BT /F1 8.6 Tf 0.17 0.20 0.24 rg 1 0 0 1 44.00 415.80 Tm (export audits, and Puppeteer automation.) Tj ET
 BT /F2 9.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 34.00 401.30 Tm (AI Application & Software Testing Developer) Tj ET
-BT /F2 8.6 Tf 0.33 0.38 0.45 rg 1 0 0 1 512.06 401.30 Tm (2024 \226 2026) Tj ET
+BT /F2 8.6 Tf 0.33 0.38 0.45 rg 1 0 0 1 475.21 401.30 Tm (Jan 2024 \226 Aug 2026) Tj ET
 BT /F2 8.5 Tf 0.72 0.61 0.37 rg 1 0 0 1 34.00 390.30 Tm (Freelancer) Tj ET
 BT /F2 8.6 Tf 0.72 0.61 0.37 rg 1 0 0 1 34.00 380.30 Tm (\225) Tj ET
 BT /F1 8.6 Tf 0.17 0.20 0.24 rg 1 0 0 1 44.00 380.30 Tm (CipherLens \(github.com/EisenDev/cipherlens\): scans sites and repos for SSL/TLS, header, and endpoint issues;) Tj ET
@@ -127,11 +127,12 @@ BT /F2 9.5 Tf 0.09 0.13 0.20 rg 1 0 0 1 34.00 110.30 Tm (OWSI Notebook \227 Inte
 BT /F2 8.4 Tf 0.72 0.61 0.37 rg 1 0 0 1 469.45 110.30 Tm (notebook.owsiusa.com) Tj ET
 BT /F1 8.3 Tf 0.33 0.38 0.45 rg 1 0 0 1 34.00 99.30 Tm (Next.js 16, React 19, TypeScript, Tailwind CSS 4, Zustand, TanStack Query, Supabase, Yjs, AWS S3, Playwright) Tj ET
 BT /F2 8.6 Tf 0.72 0.61 0.37 rg 1 0 0 1 34.00 89.30 Tm (\225) Tj ET
-BT /F1 8.6 Tf 0.17 0.20 0.24 rg 1 0 0 1 44.00 89.30 Tm (Built the OneNote-style ribbon and view modes \(with Playwright tests\), the 32-shape drawing tool, canvas table) Tj ET
-BT /F1 8.6 Tf 0.17 0.20 0.24 rg 1 0 0 1 44.00 78.30 Tm (editing, and mask tools for the AI room-visualization studio.) Tj ET
+BT /F1 8.6 Tf 0.17 0.20 0.24 rg 1 0 0 1 44.00 89.30 Tm (Built the original Next.js app \(board, ribbon, client views\), then view modes with Playwright tests, the 32-shape) Tj ET
+BT /F1 8.6 Tf 0.17 0.20 0.24 rg 1 0 0 1 44.00 78.30 Tm (drawing tool, table editing, and AI-studio mask tools.) Tj ET
 BT /F2 10.2 Tf 0.09 0.13 0.20 rg 1 0 0 1 34.00 61.30 Tm (EDUCATION) Tj ET
 0.72 0.61 0.37 RG 1.1 w 34.00 56.30 m 561.00 56.30 l S
 BT /F2 9.1 Tf 0.09 0.13 0.20 rg 1 0 0 1 34.00 46.80 Tm (University of Mindanao Digos College \227 Bachelor of Science in Information Technology) Tj ET
+BT /F2 8.6 Tf 0.33 0.38 0.45 rg 1 0 0 1 474.13 46.80 Tm (Graduated June 2026) Tj ET
 endstream
 endobj
 xref
@@ -146,5 +147,5 @@ xref
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-12986
+13080
 %%EOF

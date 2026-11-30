@@ -297,3 +297,16 @@ This log tracks major implementation milestones and content updates for the my-p
 - `npm run lint` - passed
 - `npm run build` - passed
 - Visual check of the Grace card, contact section, and resume PDF render
+
+## [2026-12-01] - Review Polish: Notebook Origin, Dates, Graduation, Labels
+### Completed
+- **OWSI Notebook:** Credited Arjay with starting the project (first commit Sep 3 and the original Next.js app on Sep 4, verified in git) on the site and resume.
+- **60% wording:** Site impact banner now matches the resume ("cut the team's operational workload by about 60%").
+- **Dates & education:** Freelancer is now Jan 2024 – Aug 2026 on both the site and resume. Added "Graduated June 2026" (BS IT, University of Mindanao Digos College) to the resume Education row and to About.
+- **Testimonial:** Removed Skyler Berry's casual quote from the Grace card at the user's request. The optional `testimonial` block stays in `ProjectsSection`, typed through a `testimonialOf()` helper, ready for a formal quote.
+- **Labels:** The Skills section title and footer link now say "Skills", matching the nav. Added Hono to the resume's Backend skills row.
+- **Resume PDF:** Regenerated as one page (Final y: 36.8).
+
+### Verification
+- `npm run lint` - passed
+- `npm run build` - passed

@@ -201,7 +201,7 @@ const resume = {
     ["AI Engineering & LLMs", "Anthropic Claude SDK, OpenAI Responses API, Gemini API, Tool-Calling Agents, Multi-Agent Coding Workflows (Onorca), Prompt Engineering"],
     ["QA & Test Automation", "Playwright (E2E Browser Suites), Vitest, Manual & Regression Testing, API & Webhook Validation, SQL/RLS Security Testing, Sentry"],
     ["Frontend & Web", "TypeScript, JavaScript, React 19, Next.js 16 (App Router), Vue 3, Tailwind CSS 4, Zustand, TanStack Query, PWA"],
-    ["Backend & APIs", "Node.js, Python, FastAPI, Laravel, PHP, WordPress / WooCommerce, REST APIs, SSE / WebSockets, Webhooks"],
+    ["Backend & APIs", "Node.js, Python, FastAPI, Laravel, Hono, PHP, WordPress / WooCommerce, REST APIs, SSE / WebSockets, Webhooks"],
     ["Data, Cloud & DevOps", "PostgreSQL, Supabase (Auth, RLS, Storage), Prisma, Redis, AWS S3, Cloudflare R2, Docker, GitHub Actions CI, Vercel"],
   ],
   experience: [
@@ -226,7 +226,7 @@ const resume = {
     {
       title: "AI Application & Software Testing Developer",
       company: "Freelancer",
-      period: "2024 – 2026",
+      period: "Jan 2024 – Aug 2026",
       bullets: [
         "CipherLens (github.com/EisenDev/cipherlens): scans sites and repos for SSL/TLS, header, and endpoint issues; outputs a scored AI fix report.",
         "SQAuto (github.com/EisenDev/SQAuto): restores legacy SQL dumps in staging, repairs orphaned records, and exports clean SQL or Excel.",
@@ -266,13 +266,14 @@ const resume = {
       url: "notebook.owsiusa.com",
       stack: "Next.js 16, React 19, TypeScript, Tailwind CSS 4, Zustand, TanStack Query, Supabase, Yjs, AWS S3, Playwright",
       bullets: [
-        "Built the OneNote-style ribbon and view modes (with Playwright tests), the 32-shape drawing tool, canvas table editing, and mask tools for the AI room-visualization studio.",
+        "Built the original Next.js app (board, ribbon, client views), then view modes with Playwright tests, the 32-shape drawing tool, table editing, and AI-studio mask tools.",
       ],
     },
   ],
   education: {
     school: "University of Mindanao Digos College",
     degree: "Bachelor of Science in Information Technology",
+    year: "Graduated June 2026",
   },
 };
 
@@ -335,6 +336,7 @@ for (const project of resume.projects) {
 y -= 2.5;
 y = sectionTitle(page.margin, y, "EDUCATION");
 text(page.margin, y, `${resume.education.school} — ${resume.education.degree}`, 9.1, colors.ink, "F2");
+text(page.width - page.margin - estimateTextWidth(resume.education.year, 8.6, true), y, resume.education.year, 8.6, colors.muted, "F2");
 y -= 10;
 
 const stream = content.join("\n");

@@ -19,7 +19,7 @@ export const profileData = {
   about: {
     title: "About Me",
     description:
-      "I am a passionate Full-Stack Web Developer and AI Application Builder focused on building and shipping robust, end-to-end digital products. I have been coding since 2021, first as a hobby and then as my specialization while studying IT at University of Mindanao Digos College. My work spans full-stack architecture—crafting responsive frontends, building reliable backend APIs, database processing, containerized environments with Docker, and integrating AI workflows and automation into clean, production-ready systems.",
+      "I am a passionate Full-Stack Web Developer and AI Application Builder focused on building and shipping robust, end-to-end digital products. I have been coding since 2021, first as a hobby and then as my specialization while earning my BS in Information Technology at University of Mindanao Digos College (graduated June 2026). My work spans full-stack architecture—crafting responsive frontends, building reliable backend APIs, database processing, containerized environments with Docker, and integrating AI workflows and automation into clean, production-ready systems.",
     highlights: [
       {
         title: "Product-focused systems",
@@ -44,7 +44,7 @@ export const profileData = {
     ],
   },
   skills: {
-    title: "Expertise",
+    title: "Skills",
     description:
       "A practical mix of AI product work, migration tooling, auditing systems, automation workflows, and full-stack implementation.",
     categories: [
@@ -108,7 +108,7 @@ export const profileData = {
           "4 Live Products",
           "QA & CI Quality Gates",
         ],
-        impact: "Implemented websites and automated features that reduced company operational workload by 60%.",
+        impact: "Built websites and automated features that cut the team's operational workload by about 60%.",
         description:
           "One of the first two developers at sister companies Old World Stone Imports USA (OWSI) and Gemstone Development LLC, working with founder Skyler Berry. I build and maintain their web platforms, internal operations tools, and AI assistants, and I test everything I ship.",
         highlights: [
@@ -121,7 +121,7 @@ export const profileData = {
       {
         role: "AI Application & Software Testing Developer",
         company: "Freelancer",
-        period: "2024 – 2026",
+        period: "Jan 2024 – Aug 2026",
         description:
           "Built AI-powered application concepts, automation workflows, crawling/auditing systems, and backend-driven data tools.",
         highlights: [
@@ -274,10 +274,11 @@ export const profileData = {
         title: "OWSI Notebook",
         category: "Interior design workspace / Collaborative canvas & client OS",
         description:
-          "OneNote-inspired interior design workspace and client portal for Old World Stone & Gemstone Development, built by a two-developer team. Designers organize free-form notebook canvases, build Standard and Full House design boards, manage client intake, and share scoped pages with clients. My part was the drawing, table, and image-editing tools listed below.",
+          "OneNote-inspired interior design workspace and client portal for Old World Stone & Gemstone Development, built by a two-developer team. Designers organize free-form notebook canvases, build Standard and Full House design boards, manage client intake, and share scoped pages with clients. I started the original app; my later work is the toolbar, drawing, table, and image-editing tools listed below.",
         tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Zustand", "TanStack Query", "Supabase", "PostgreSQL", "Yjs", "AWS S3", "ONNX Runtime", "Sentry"],
         status: "Contributor (2-Dev Team) · Live Production",
         highlights: [
+          "Started the project: made the first commit and built the original Next.js app (board, ribbon, and client views)",
           "Built the OneNote-style ribbon interface with editing and viewing modes, plus a Playwright test suite for it",
           "Built the shapes and drawing tool: a 32-shape library, 8-point resizing, 360° rotation, and lines that anchor to shapes and images",
           "Added table editing to the canvas context menu: insert rows and columns, and tables that grow with their content",
@@ -299,11 +300,6 @@ export const profileData = {
           "Deterministic cost estimates: box and square-foot rounding matches the cart, three design tiers (Smart value, Designer pick, Luxury) are checked to stay in price order, and matching trim pieces are added automatically",
           "Lead handoff and guardrails: a 'Send to OWSI' form posts to the CRM and emails the team a design page rebuilt from the live catalog, with daily cost caps, rate limits, a honeypot, and a mic button with speech-to-text",
         ],
-        testimonial: {
-          quote: "Wow, that's sick, Arjay.",
-          author: "Skyler Berry",
-          title: "Founder, OWSI & Gemstone Development · on first seeing Grace",
-        },
         websiteUrl: "https://oldworldstoneimports.com/",
         imageUrl: "/projects/owsi-grace-chat.png",
       },
