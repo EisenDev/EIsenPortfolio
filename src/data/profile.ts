@@ -19,7 +19,7 @@ export const profileData = {
   about: {
     title: "About Me",
     description:
-      "I am a passionate Full-Stack Web Developer and AI Application Builder focused on building and shipping robust, end-to-end digital products. I studied at University of Mindanao Digos College, where I built a strong foundation in IT and practical software engineering. My work spans full-stack architecture—crafting responsive frontends, building reliable backend APIs, database processing, containerized environments with Docker, and integrating AI workflows and automation into clean, production-ready systems.",
+      "I am a passionate Full-Stack Web Developer and AI Application Builder focused on building and shipping robust, end-to-end digital products. I have been coding since 2021, first as a hobby and then as my specialization while studying IT at University of Mindanao Digos College. My work spans full-stack architecture—crafting responsive frontends, building reliable backend APIs, database processing, containerized environments with Docker, and integrating AI workflows and automation into clean, production-ready systems.",
     highlights: [
       {
         title: "Product-focused systems",
@@ -52,9 +52,10 @@ export const profileData = {
         name: "AI application development",
         items: [
           "Anthropic Claude SDK",
+          "OpenAI Responses API",
           "Gemini API",
           "Embedded AI assistants",
-          "Onorca",
+          "Multi-agent coding workflows (Onorca)",
           "LLM integration",
           "AI agents",
           "Prompt engineering",
@@ -64,7 +65,9 @@ export const profileData = {
       {
         name: "QA, testing & automation",
         items: [
-          "Playwright (E2E suites)",
+          "Playwright (30+ E2E suites)",
+          "Manual & regression testing",
+          "CI quality gates (GitHub Actions)",
           "Vitest",
           "Automated regression testing",
           "SQL/RLS security testing",
@@ -75,7 +78,7 @@ export const profileData = {
       },
       {
         name: "Full-stack development",
-        items: ["TypeScript", "React", "Next.js", "Vue 3", "Laravel", "FastAPI", "Node.js"],
+        items: ["TypeScript", "React", "Next.js", "Vue 3", "Laravel", "FastAPI", "Node.js", "PHP / WordPress"],
       },
       {
         name: "Data & infrastructure",
@@ -93,63 +96,50 @@ export const profileData = {
       "Recent work centered on practical product building, AI workflows, automation systems, and clean implementation.",
     items: [
       {
-        role: "Senior Developer (Founding Developer)",
+        role: "Senior Developer: AI, Full-Stack & QA Lead (Founding Developer)",
         company: "Old World Stone Imports USA (OWSI) & Gemstone Development LLC",
-        location: "Utah, USA (Remote)",
-        period: "2026 – Present",
+        location: "Philippines · Remote for Utah-based companies",
+        period: "Sep 2026 – Present",
         current: true,
         highlighted: true,
         tags: [
           "Founding Developer",
           "AI Assistant Workflows",
-          "Onorca",
-          "3 Shipped Platforms",
-          "Internal SaaS Architecture",
+          "4 Live Products",
+          "QA & CI Quality Gates",
         ],
         impact: "Implemented websites and automated features that reduced company operational workload by 60%.",
         description:
-          "Serving as one of the first two foundational developers across sister enterprises Old World Stone Imports USA (OWSI) and Gemstone Development LLC under founder Skyler Berry. Architecting and shipping enterprise web platforms, operational management systems, and SaaS-ready architectures embedded with AI assistants and automated workflows.",
+          "One of the first two developers at sister companies Old World Stone Imports USA (OWSI) and Gemstone Development LLC, working with founder Skyler Berry. I build and maintain their web platforms, internal operations tools, and AI assistants, and I test everything I ship.",
         highlights: [
-          "Spearheading full-stack engineering and system architecture across dual Utah-based enterprises (OWSI and Gemstone Development LLC) and upcoming ventures under unified leadership as one of the first two developers.",
-          "Personally architected and built Gemstone Construction and OWSI Giveaways end-to-end, while co-developing OWSI Notebook as part of a two-developer engineering team—reducing company operational workload by 60%.",
-          "Embedded intelligent AI assistants and automated intelligence layers directly into web platforms, accelerating day-to-day team workflows, data processing, and operational efficiency.",
-          "Leveraged cutting-edge AI-accelerated development workflows (including Onorca) to rapidly prototype, build, and optimize enterprise systems with high speed and high reliability.",
+          "Lead developer on Gemstone Construction and OWSI Giveaways, and contributor on OWSI Notebook in a two-developer team.",
+          "Lead developer of Grace, the AI design and sales assistant live on oldworldstoneimports.com: product search, room previews, cost estimates, and lead capture.",
+          "Wrote 30+ Playwright E2E suites for OWSI Giveaways and set up the Gemstone CI pipeline (format, lint, type checks, tests, and build on every pull request).",
+          "Use multi-agent AI coding workflows (Onorca) to prototype and review features faster, with automated tests and manual checks before every release.",
         ],
       },
       {
-        role: "AI Application Developer / Automation Builder",
+        role: "AI Application & Software Testing Developer",
         company: "Freelancer",
         period: "2024 – 2026",
         description:
           "Built AI-powered application concepts, automation workflows, crawling/auditing systems, and backend-driven data tools.",
         highlights: [
-          "Designed workflows where AI supports automation, prediction, analysis, validation, or decision support.",
-          "Used AI-assisted development tools while maintaining responsibility for system design, debugging, code quality, and product functionality.",
-          "Worked across full-stack implementation, APIs, databases, and deployment planning.",
+          "CipherLens (github.com/EisenDev/cipherlens): scans a website or code repository for SSL/TLS, security header, and exposed-endpoint issues, then produces a scored report with AI remediation steps.",
+          "SQAuto (github.com/EisenDev/SQAuto): restores a legacy SQL dump in a staging sandbox, repairs orphaned records, validates the data, and exports clean PostgreSQL, MySQL, or Excel files.",
+          "Used AI-assisted development tools while staying responsible for system design, debugging, testing, and code quality.",
         ],
       },
       {
-        role: "Full-Stack Automation & System Developer",
+        role: "Full-Stack, QA & Automation Developer",
         company: "Infosoft (Mini Clean Business Solutions)",
-        period: "2026",
+        period: "Apr – Jul 2026",
         description:
           "Developed full-stack systems involving database workflows, backend APIs, frontend dashboards, and automated processing pipelines.",
         highlights: [
           "Worked with SQL migration, browser automation, data extraction, validation, cloud storage, and deployment workflows.",
           "Used documentation-first planning and modular architecture to support safer implementation and maintainability.",
           "Built processing flows for validation, auditing, export handling, and structured data review.",
-        ],
-      },
-      {
-        role: "Continuous Applied Practice: Tools, UI/UX, AI & Third-Party APIs",
-        company: "Independent Practice & Learning",
-        period: "2023 – 2026",
-        description:
-          "Continuous hands-on practice exploring modern developer tools, UI/UX design systems, AI integration, and third-party APIs.",
-        highlights: [
-          "Crafted responsive interfaces, reusable component systems, and Figma-to-code workflows using Tailwind CSS.",
-          "Integrated third-party REST APIs, webhooks, authentication services, and cloud storage providers.",
-          "Continuously learning and experimenting with emerging AI tooling, prompt engineering, and automation workflows.",
         ],
       },
     ],
@@ -165,7 +155,7 @@ export const profileData = {
       },
       {
         name: "Backend",
-        items: ["Laravel", "FastAPI", "Node.js", "Hono", "REST APIs", "WebSockets", "Webhooks"],
+        items: ["Laravel", "FastAPI", "Node.js", "PHP / WordPress", "Hono", "REST APIs", "WebSockets", "Webhooks"],
       },
       {
         name: "Data",
@@ -173,7 +163,7 @@ export const profileData = {
       },
       {
         name: "AI, QA & automation",
-        items: ["Anthropic Claude", "Gemini API", "Onorca", "Playwright", "Vitest", "AI agents", "Puppeteer", "Workflow automation"],
+        items: ["Anthropic Claude", "OpenAI API", "Gemini API", "Onorca", "Playwright", "Vitest", "AI agents", "Puppeteer", "Workflow automation"],
       },
     ],
   },
@@ -185,8 +175,8 @@ export const profileData = {
       {
         title: "Embedded AI assistants & workflow acceleration",
         description:
-          "Embedding intelligent AI assistants and automated review workflows directly into websites and internal platforms (leveraging Onorca and LLM integrations) to streamline daily operations, automate repetitive tasks, and unlock faster team productivity.",
-        tags: ["Onorca", "AI Assistants", "Acceleration"],
+          "Embedding AI assistants and automated review workflows directly into websites and internal platforms, such as Grace, the AI design and sales assistant on the OWSI store, to automate repetitive work and speed up daily operations.",
+        tags: ["AI Assistants", "Tool calling", "Automation"],
       },
       {
         title: "AI-powered workflows",
@@ -215,7 +205,7 @@ export const profileData = {
       {
         title: "AI-assisted development",
         description:
-          "Using AI agents and CLI tools to improve coding, debugging, documentation, and iteration while keeping engineering responsibility with me.",
+          "Running multi-agent coding workflows (Onorca, Claude, Codex) for coding, debugging, documentation, and review, while I stay responsible for the design, testing, and final code.",
         tags: ["Coding", "Quality"],
       },
     ],
@@ -231,7 +221,7 @@ export const profileData = {
       },
       {
         name: "AI Agents & Workflows",
-        items: ["Onorca", "ChatGPT", "Gemini CLI", "Codex CLI", "Claude"],
+        items: ["Onorca (multi-agent coding)", "ChatGPT", "Gemini CLI", "Codex CLI", "Claude"],
       },
       {
         name: "Design",
@@ -246,15 +236,15 @@ export const profileData = {
   projects: {
     title: "Projects",
     description:
-      "Live production platforms, enterprise workspaces, and AI-powered systems architected and shipped for real business operations.",
+      "Live production platforms, business workspaces, and AI-powered systems built and shipped for real business operations.",
     items: [
       {
         title: "Gemstone Construction",
         category: "Construction operations / Project & financial workspace",
         description:
-          "End-to-end construction management workspace, installable PWA, and public brand portal personally architected and built from the ground up for Gemstone Development LLC in Utah. Unifies multi-project portfolio tracking, decimal-safe budgeting, AI-assisted bid intake & leveling, AP invoice ledgers, bank draw requests, and interactive multi-crew scheduling.",
+          "End-to-end construction management workspace, installable PWA, and public brand portal for Gemstone Development LLC in Utah. I led the architecture and most of the build. Unifies multi-project portfolio tracking, decimal-safe budgeting, AI-assisted bid intake & leveling, AP invoice ledgers, bank draw requests, and interactive multi-crew scheduling.",
         tech: ["Next.js 16", "React 19", "TypeScript", "PostgreSQL", "Supabase", "Anthropic Claude AI", "Leaflet Maps", "RingCentral SMS", "Web Push PWA", "Playwright"],
-        status: "Sole Developer · Live Production",
+        status: "Lead Developer · Live Production",
         highlights: [
           "Full-featured construction financial engine covering project budgets, RFP bid requests, AI PDF bid intake & leveling, AP invoice ledgers, change orders, and bank draw requests",
           "Interactive multi-crew project scheduler with date-range selection, contractor RSVP portals, automated cron reminders, and RingCentral SMS notifications",
@@ -268,9 +258,9 @@ export const profileData = {
         title: "OWSI Giveaways",
         category: "Verified campaign platform / Live raffle & giveaway engine",
         description:
-          "Custom enterprise giveaway and live raffle platform personally designed and built end-to-end for Old World Stone Imports (OWSI) to replace Gleam. Eliminates unverified winners and manual redraws through pre-draw social proof verification, hybrid Meta API + screenshot review queues, passwordless participant portals, and synchronized live raffle wheel rooms.",
+          "Custom giveaway and live raffle platform for Old World Stone Imports (OWSI) that replaced Gleam. I led the design and build and wrote most of its test suites. Eliminates unverified winners and manual redraws through pre-draw social proof verification, hybrid Meta API + screenshot review queues, passwordless participant portals, and synchronized live raffle wheel rooms.",
         tech: ["Next.js 16", "React 19", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS 4", "Anthropic AI", "Meta Graph API", "Resend", "Playwright"],
-        status: "Sole Developer · Live Production",
+        status: "Lead Developer · Live Production",
         highlights: [
           "Hybrid task verification engine combining automated Facebook/Instagram comment checks via Meta API with a structured admin screenshot review queue",
           "Interactive shared live raffle wheel room supporting real-time synchronized draws, practice spins, weighted or equal-odds modes, and immutable audit trails",
@@ -284,33 +274,38 @@ export const profileData = {
         title: "OWSI Notebook",
         category: "Interior design workspace / Collaborative canvas & client OS",
         description:
-          "OneNote-inspired collaborative interior design workspace and client portal built for Old World Stone & Gemstone Development as part of a two-developer team. Enables designers to organize free-form notebook canvases, build Standard and Full House design boards, manage client intake, run AI visual tools, and collaborate with clients via scoped page sharing.",
+          "OneNote-inspired interior design workspace and client portal for Old World Stone & Gemstone Development, built by a two-developer team. Designers organize free-form notebook canvases, build Standard and Full House design boards, manage client intake, and share scoped pages with clients. My part was the drawing, table, and image-editing tools listed below.",
         tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Zustand", "TanStack Query", "Supabase", "PostgreSQL", "Yjs", "AWS S3", "ONNX Runtime", "Sentry"],
-        status: "Core Contributor (2-Dev Team) · Live Production",
+        status: "Contributor (2-Dev Team) · Live Production",
         highlights: [
-          "Free-form notebook canvas supporting sections, nested pages, rich tables, ink drawing, shapes, OneNote file imports, and page-level live auto-save",
-          "Interactive Design Boards with Standard & Full House templates, countertop slab worksheets, product libraries, and embedded AI Visual/Picture Studio tools",
-          "Granular client sharing & intake portal where clients access dedicated boards and pinned photo comment threads while keeping internal team notes private",
-          "Real-time collaboration powered by Server-Sent Events (SSE), Yjs synchronization, Zustand + React Query caching, and offline asset packaging",
+          "Built the OneNote-style ribbon interface with editing and viewing modes, plus a Playwright test suite for it",
+          "Built the shapes and drawing tool: a 32-shape library, 8-point resizing, 360° rotation, and lines that anchor to shapes and images",
+          "Added table editing to the canvas context menu: insert rows and columns, and tables that grow with their content",
+          "Added background-enhancement and manual mask tools to Picture Studio, the board's AI room-visualization tool",
         ],
         websiteUrl: "https://notebook.owsiusa.com/",
         imageUrl: "/projects/owsi-notebook.png",
       },
       {
-        title: "Avenor",
-        category: "AI career platform / Modular monolith",
+        title: "Grace: OWSI AI Design & Sales Assistant",
+        category: "AI sales assistant / WordPress & WooCommerce plugin",
         description:
-          "AI-first career management platform built as a domain-driven modular monolith in Next.js. Integrates Google OAuth, Gmail and Google Calendar APIs, multi-provider AI abstractions (Gemini, OpenAI, Anthropic), structured resume parsing, application tracking, and Docker containerization.",
-        tech: ["Next.js 16", "React 19", "TypeScript", "Prisma", "PostgreSQL", "Tailwind CSS", "Auth.js", "Gemini API", "Docker"],
-        status: "Active case study",
+          "AI design consultant built into the Old World Stone Imports online store. Shoppers describe a room or upload a photo, and Grace recommends real products from the live catalog, shows them in the customer's own room, prices the job, and sends the finished design to the sales team.",
+        tech: ["PHP", "WordPress", "WooCommerce Store API", "OpenAI Responses API", "OpenAI Image Edits", "Speech-to-text", "JavaScript", "Resend", "GoHighLevel webhooks"],
+        status: "Lead Developer · Live Production",
         highlights: [
-          "Domain-driven modular monolith architecture with isolated service layers, strict module boundaries, and Prisma ORM",
-          "Multi-provider AI abstraction layer (Gemini, OpenAI, Anthropic) with asynchronous processing and token telemetry",
-          "Automated Google Workspace integrations for Gmail ingestion, calendar scheduling, and OAuth session authentication",
-          "Containerized deployment with multi-stage Docker builds and automated CI/CD pipeline",
+          "Tool-calling agent: the model can only use read-only tools (search products, product details, photos, estimates, room preview, design options), so every recommendation is a real product a logged-out shopper can buy",
+          "Room visualizer: the server signs a render ticket listing exactly which products go on which surfaces, so the browser can't change the prompt; customer photos are never stored on the server",
+          "Deterministic cost estimates: box and square-foot rounding matches the cart, three design tiers (Smart value, Designer pick, Luxury) are checked to stay in price order, and matching trim pieces are added automatically",
+          "Lead handoff and guardrails: a 'Send to OWSI' form posts to the CRM and emails the team a design page rebuilt from the live catalog, with daily cost caps, rate limits, a honeypot, and a mic button with speech-to-text",
         ],
-        repositoryUrl: "https://github.com/EisenDev/Avenor",
-        imageUrl: "/projects/avenor.png",
+        testimonial: {
+          quote: "Wow, that's sick, Arjay.",
+          author: "Skyler Berry",
+          title: "Founder, OWSI & Gemstone Development · on first seeing Grace",
+        },
+        websiteUrl: "https://oldworldstoneimports.com/",
+        imageUrl: "/projects/owsi-grace-chat.png",
       },
     ],
   },
@@ -324,6 +319,7 @@ export const profileData = {
     location: "Remote / Global",
     availability: "Open to AI application development and automation-focused opportunities",
     socials: [
+      { name: "Email", href: "mailto:arjayescabas102@gmail.com" },
       { name: "GitHub", href: "https://github.com/EisenDev" },
       { name: "LinkedIn", href: "https://www.linkedin.com/in/arjay-escabas-8a30413a0/" },
       { name: "OnlineJobs.ph", href: "https://www.onlinejobs.ph/jobseekers/info/4691563" },

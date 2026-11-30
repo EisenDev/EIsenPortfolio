@@ -91,6 +91,17 @@ export function ProjectsSection() {
                       ))}
                     </ul>
 
+                    {"testimonial" in project && project.testimonial ? (
+                      <figure className="mb-10 border-l-2 border-accent/60 pl-5">
+                        <blockquote className="text-base font-semibold text-foreground">
+                          &ldquo;{project.testimonial.quote}&rdquo;
+                        </blockquote>
+                        <figcaption className="mt-2 text-xs text-muted">
+                          <span className="font-bold text-foreground/80">{project.testimonial.author}</span>, {project.testimonial.title}
+                        </figcaption>
+                      </figure>
+                    ) : null}
+
                     <div className="mt-auto">
                       <Link
                         href={("websiteUrl" in project && project.websiteUrl ? project.websiteUrl : "repositoryUrl" in project && project.repositoryUrl ? project.repositoryUrl : "#")}

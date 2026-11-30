@@ -277,3 +277,23 @@ This log tracks major implementation milestones and content updates for the my-p
 
 
 
+
+## [2026-12-01] - Grace AI Assistant Project, Accurate Credits, and Resume Accuracy Pass
+### Completed
+- **Project Swap:** Replaced `Avenor` with **Grace: OWSI AI Design & Sales Assistant** (WordPress/WooCommerce plugin, OpenAI Responses API tool-calling agent, signed room-visualizer renders, deterministic estimates, Resend + GoHighLevel lead handoff). Details verified from `/home/eisen/workspace/Chatbot-OWSIUSA/owsi-chat-v2`. Thumbnail `public/projects/owsi-grace-chat.png` captured from the live site with the widget open.
+- **Testimonial:** Added an optional `testimonial` field to project items, rendered as a quote block in `ProjectsSection`. Grace carries Skyler Berry's reply from the team chat (Nov 10, 2026).
+- **Credit labels (verified against git authorship):** Gemstone Construction and OWSI Giveaways changed from "Sole Developer" to "Lead Developer"; OWSI Notebook changed to "Contributor (2-Dev Team)" with highlights limited to features Arjay committed (ribbon/view modes + Playwright suite, shapes/drawing tool, table editing, Picture Studio mask tools).
+- **Experience:** Removed the "Continuous Applied Practice" entry (coding-since-2021 moved into About). Added months (OWSI Sep 2026 – Present, Infosoft Apr – Jul 2026), aligned titles with the resume, changed location to "Philippines · Remote for Utah-based companies", and added CipherLens/SQAuto GitHub links with one-line results.
+- **Wording:** "enterprises" → "companies", "zero-regression" → "catching regressions before each release", "AI Visual Studio" → "AI room-visualization tools", Onorca described as "multi-agent coding workflows". The 60% workload figure appears once on the resume and once in the portfolio impact banner.
+- **Contact:** Added an Email (`mailto:`) button with the `Mail` icon; mailto links open without `target="_blank"`.
+- **Resume PDF:** New summary, full LinkedIn URL, Grace project, Gemstone CI pipeline, and 30+ Playwright suites. Regenerated at single page (Final y: 36.8; contact line reduced to 7.2pt to fit the full LinkedIn URL).
+
+### Deviations from the review notes
+- Notebook's GitHub Actions (lint/build, security, nightly backups) were authored by Asnari Pacalna, so they are **not** claimed. Only Gemstone's `checks.yml` (authored by EisenDev) is cited as Arjay's CI work.
+- "35+ Playwright suites" was reduced to "30+": 33 of the 36 `*.e2e.mjs` suites in `giveaway/web/tests/` were created by Arjay/EisenDev.
+- Graduation year not added (not provided).
+
+### Verification
+- `npm run lint` - passed
+- `npm run build` - passed
+- Visual check of the Grace card, contact section, and resume PDF render

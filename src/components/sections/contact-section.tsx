@@ -1,7 +1,7 @@
 import { Container } from "@/components/layout/container";
 import { MotionWrapper } from "@/components/motion/motion-wrapper";
 import { profileData } from "@/data/profile";
-import { Code2, Globe, FileText, ArrowUpRight, UserCircle } from "lucide-react";
+import { Code2, Globe, FileText, ArrowUpRight, UserCircle, Mail } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 export function ContactSection() {
@@ -9,6 +9,7 @@ export function ContactSection() {
 
   const getSocialIcon = (name: string) => {
     switch (name.toLowerCase()) {
+      case "email": return <Mail className="w-5 h-5" />;
       case "github": return <Code2 className="w-5 h-5" />;
       case "linkedin": return <Globe className="w-5 h-5" />;
       case "onlinejobs.ph": return <UserCircle className="w-5 h-5" />;
@@ -39,8 +40,8 @@ export function ContactSection() {
                 <a 
                   key={social.name}
                   href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  target={social.href.startsWith("mailto:") ? undefined : "_blank"}
+                  rel={social.href.startsWith("mailto:") ? undefined : "noopener noreferrer"}
                   className={cn(
                     "flex items-center gap-3 h-14 px-8 rounded-full transition-all font-bold",
                     social.name === "GitHub"

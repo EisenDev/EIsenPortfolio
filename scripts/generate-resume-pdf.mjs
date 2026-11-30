@@ -193,35 +193,34 @@ const resume = {
     { icon: "mail", text: "arjayescabas102@gmail.com" },
     { icon: "pin", text: "Philippines (Remote)" },
     { icon: "link", text: "arjayescabas.me" },
-    { icon: "link", text: "linkedin.com/in/arjay-esc" },
+    { icon: "link", text: "linkedin.com/in/arjay-escabas-8a30413a0" },
   ],
   summary:
-    "Senior Full-Stack Developer, AI Engineer & QA Automation Specialist. Founding engineer for Utah-based enterprises (OWSI & Gemstone Development LLC), architecting production platforms that reduced company operational workload by 60%. Proven expertise in LLM/agent orchestration (Anthropic Claude SDK, Gemini API, Onorca), modern web systems (Next.js 16, React 19, TypeScript, Python, FastAPI, PostgreSQL, Supabase), and rigorous software quality engineering (Playwright E2E browser suites, Vitest, SQL RLS security testing, API validation, and CI/CD quality gates).",
+    "Full-stack developer and AI engineer with five years of hands-on coding and two years shipping production software. As one of two founding developers at OWSI and Gemstone Development (Utah, remote), I help build and maintain three live web platforms and led Grace, an AI sales assistant used by real customers, with automated testing behind every release. I work fast, test what I ship, and own problems end to end.",
   skills: [
-    ["AI Engineering & LLMs", "Anthropic Claude SDK, Gemini API, OpenAI, Onorca Workflows, AI Agents, Prompt Engineering, PDF/Document AI Parsing"],
-    ["QA & Test Automation", "Playwright (E2E Browser Suites), Vitest, Regression Testing, API & Webhook Validation, SQL/RLS Security Testing, TDD, Sentry"],
+    ["AI Engineering & LLMs", "Anthropic Claude SDK, OpenAI Responses API, Gemini API, Tool-Calling Agents, Multi-Agent Coding Workflows (Onorca), Prompt Engineering"],
+    ["QA & Test Automation", "Playwright (E2E Browser Suites), Vitest, Manual & Regression Testing, API & Webhook Validation, SQL/RLS Security Testing, Sentry"],
     ["Frontend & Web", "TypeScript, JavaScript, React 19, Next.js 16 (App Router), Vue 3, Tailwind CSS 4, Zustand, TanStack Query, PWA"],
-    ["Backend & APIs", "Node.js, Python, FastAPI, Laravel, REST APIs, Server Actions, SSE / WebSockets, Meta Graph & RingCentral APIs"],
-    ["Data, Cloud & DevOps", "PostgreSQL, Supabase (Auth, RLS, Storage), Prisma, Redis, AWS S3, Cloudflare R2, Docker, GitHub Actions CI/CD, Vercel"],
+    ["Backend & APIs", "Node.js, Python, FastAPI, Laravel, PHP, WordPress / WooCommerce, REST APIs, SSE / WebSockets, Webhooks"],
+    ["Data, Cloud & DevOps", "PostgreSQL, Supabase (Auth, RLS, Storage), Prisma, Redis, AWS S3, Cloudflare R2, Docker, GitHub Actions CI, Vercel"],
   ],
   experience: [
     {
       title: "Senior Developer — AI, Full-Stack & QA Lead (Founding Developer)",
-      company: "Old World Stone Imports USA (OWSI) & Gemstone Development LLC — Utah, USA (Remote)",
-      period: "2026 – Present",
+      company: "Old World Stone Imports USA (OWSI) & Gemstone Development LLC — Philippines, remote for Utah-based companies",
+      period: "Sep 2026 – Present",
       bullets: [
-        "Founding engineer (1 of 2 developers) directing architecture, AI integration, and QA across 3 production web platforms (gemstone-construction.owsiusa.com, giveaways.owsiusa.com, notebook.owsiusa.com), reducing company operational workload by 60%.",
-        "Engineered embedded AI workflows (Anthropic Claude PDF bid/plan verification, AI Visual Studio tools, Onorca agent orchestration) alongside deterministic financial and campaign systems.",
-        "Built comprehensive Playwright E2E test suites, Vitest unit tests, hydration verifiers, and PostgreSQL/Supabase RLS security tests validating live draw rooms, OTP auth flows, and multi-viewport responsiveness pre-release.",
+        "One of 2 founding developers: lead developer on Gemstone Construction, OWSI Giveaways, and the Grace AI sales assistant, and contributor on OWSI Notebook. Together these cut the team's operational workload by about 60%.",
+        "Built AI into each product: Claude PDF bid and plan checks, AI room-visualization tools, and a tool-calling OpenAI agent, and used multi-agent coding workflows (Onorca) to build and review faster.",
+        "Wrote 30+ Playwright E2E suites, Vitest unit tests, and Supabase RLS security tests, and set up the Gemstone CI pipeline (format, lint, type checks, tests, and build on every pull request).",
       ],
     },
     {
-      title: "Full-Stack Web, QA & Automation Developer",
+      title: "Full-Stack, QA & Automation Developer",
       company: "Infosoft (Mini Clean Business Solutions)",
-      period: "2026",
+      period: "Apr – Jul 2026",
       bullets: [
-        "Developed full-stack web applications, REST APIs, and automated SQL migration pipelines with staging-first data validation and browser automation (Puppeteer).",
-        "Designed deterministic verification rules, automated data integrity checks, and export auditing flows to eliminate migration defects before production deployment.",
+        "Built web apps, REST APIs, and SQL migration pipelines with staging-first validation, data integrity checks, export audits, and Puppeteer automation.",
       ],
     },
     {
@@ -229,37 +228,45 @@ const resume = {
       company: "Freelancer",
       period: "2024 – 2026",
       bullets: [
-        "Engineered AI-powered applications, automated web crawling/auditing platforms (CipherLens, SQAuto), and defensive security/QA scanners evaluating SSL/TLS, HTTP headers, exposed endpoints, and repository hygiene.",
-        "Integrated multi-provider LLM pipelines (Gemini, OpenAI, Anthropic) for automated risk scoring, anomaly detection, and remediation reporting.",
+        "CipherLens (github.com/EisenDev/cipherlens): scans sites and repos for SSL/TLS, header, and endpoint issues; outputs a scored AI fix report.",
+        "SQAuto (github.com/EisenDev/SQAuto): restores legacy SQL dumps in staging, repairs orphaned records, and exports clean SQL or Excel.",
       ],
     },
   ],
   projects: [
     {
-      title: "Gemstone Construction — Operations & Financial Workspace (Sole Developer)",
+      title: "Grace — OWSI AI Design & Sales Assistant (Lead Developer)",
+      url: "oldworldstoneimports.com",
+      stack: "PHP, WordPress, WooCommerce Store API, OpenAI Responses API & Image Edits, Speech-to-Text, JavaScript, Resend, GoHighLevel",
+      bullets: [
+        "Tool-calling agent limited to read-only catalog tools, so it only recommends real products; shows them in the customer's own room photo through signed render tickets and never stores photos.",
+        "Prices each design with deterministic box and square-foot math that matches the cart, offers 3 price-ordered tiers, and sends leads to the CRM and sales team with daily cost caps and rate limits.",
+      ],
+    },
+    {
+      title: "Gemstone Construction — Operations & Financial Workspace (Lead Developer)",
       url: "gemstone-construction.owsiusa.com",
       stack: "Next.js 16, React 19, TypeScript, PostgreSQL, Supabase, Anthropic Claude AI, Leaflet, RingCentral SMS, Playwright, Vitest",
       bullets: [
-        "Personally architected full-stack construction PWA covering decimal-safe project budgets, Claude AI PDF bid intake & leveling, AP invoice ledgers, bank draw requests, Leaflet maps, and multi-crew SMS scheduling.",
-        "Implemented automated Playwright E2E verification, site hydration checks, and Vitest test suites enforcing zero-regression releases across phone, tablet, and desktop viewports.",
+        "Led the build of a construction PWA covering decimal-safe budgets, Claude AI PDF bid intake & leveling, AP invoices, bank draw requests, Leaflet maps, and multi-crew SMS scheduling.",
+        "Set up Playwright E2E checks, hydration checks, Vitest suites, and a CI pipeline, catching regressions before each release across phone, tablet, and desktop.",
       ],
     },
     {
-      title: "OWSI Giveaways — Verified Campaign & Live Raffle Engine (Sole Developer)",
+      title: "OWSI Giveaways — Verified Campaign & Live Raffle Engine (Lead Developer)",
       url: "giveaways.owsiusa.com",
       stack: "Next.js 16, React 19, TypeScript, Supabase RLS, Tailwind CSS 4, Anthropic AI, Meta Graph API, Resend, Playwright",
       bullets: [
-        "Engineered custom Gleam replacement featuring hybrid Meta Graph API comment verification, admin screenshot review queues, passwordless 6-digit OTP portals, and synchronized live raffle wheel draw rooms.",
-        "Authored 12+ automated Playwright E2E test suites (entry-flow, review-flow, draw-flow, shared-live-room, meta-flow) and PostgreSQL RLS security tests validating campaign integrity.",
+        "Built a Gleam replacement with Meta Graph API comment verification, admin screenshot review queues, passwordless 6-digit OTP portals, and synchronized live raffle draw rooms.",
+        "Wrote 30+ Playwright E2E suites (entry, review, draw, shared live room, Meta flows) and PostgreSQL RLS security tests validating campaign integrity.",
       ],
     },
     {
-      title: "OWSI Notebook — Collaborative Interior Design Canvas & Client OS (Core Contributor)",
+      title: "OWSI Notebook — Interior Design Canvas & Client Portal (Contributor, 2-dev team)",
       url: "notebook.owsiusa.com",
-      stack: "Next.js 16, React 19, TypeScript, Tailwind CSS 4, Zustand, TanStack Query, Supabase, Yjs, AWS S3, Sentry, Playwright",
+      stack: "Next.js 16, React 19, TypeScript, Tailwind CSS 4, Zustand, TanStack Query, Supabase, Yjs, AWS S3, Playwright",
       bullets: [
-        "Co-developed OneNote-inspired workspace supporting free-form canvases, Standard/Full House design boards, slab worksheets, AI Visual Studio tools, and scoped client-sharing portals.",
-        "Maintained automated browser/HTTP test suites, offline asset verification scripts, and Sentry error telemetry across real-time SSE and Yjs collaborative workflows.",
+        "Built the OneNote-style ribbon and view modes (with Playwright tests), the 32-shape drawing tool, canvas table editing, and mask tools for the AI room-visualization studio.",
       ],
     },
   ],
@@ -275,7 +282,7 @@ centeredText(y, resume.name, 20, colors.ink, "F2");
 y -= 13.5;
 centeredText(y, resume.headline, 8.8, colors.accent, "F2");
 y -= 13.5;
-centeredContactLine(y, resume.contactItems, 7.9);
+centeredContactLine(y, resume.contactItems, 7.2);
 y -= 11;
 line(page.margin, y, page.width - page.margin, y, 1.15, colors.ink);
 y -= 14;

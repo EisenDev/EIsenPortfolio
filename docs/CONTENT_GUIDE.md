@@ -44,8 +44,9 @@ This document provides guidelines and placeholders for all copy and content with
     - **Design & product execution:** UI/UX implementation, Figma, responsive layouts, component systems, documentation-first planning, product workflow planning.
 
 ### 4. Experience
-- **Active Current Role:** Senior Developer (Founding Developer) at Old World Stone Imports USA (OWSI) & Gemstone Development LLC (Utah, USA - Skyler Berry ventures), 2026 – Present. Highlighted at the very top with active position beacon, platform delivery highlights, and AI assistant/Onorca workflows.
-- **Rules:** Clearly distinguish the confirmed active current position at the top from prior roles (Infosoft, Freelancer, Continuous Applied Practice). Keep roles grounded and execution-focused.
+- **Active Current Role:** Senior Developer: AI, Full-Stack & QA Lead (Founding Developer) at Old World Stone Imports USA (OWSI) & Gemstone Development LLC, Sep 2026 – Present. Location: Philippines · Remote for Utah-based companies.
+- **Prior roles:** Full-Stack, QA & Automation Developer at Infosoft (Apr – Jul 2026); AI Application & Software Testing Developer, Freelancer (2024 – 2026). Job titles must match the resume exactly.
+- **Rules:** Keep roles grounded and execution-focused. Role labels must match commit history (Lead Developer / Contributor), never "Sole Developer". "Coding since 2021" lives in About, not as a job entry.
 
 ### 5. AI Application Development
 - **Label:** AI workflow
@@ -53,10 +54,10 @@ This document provides guidelines and placeholders for all copy and content with
 
 ### 6. Selected Work
 - **Format:**
-  - Gemstone Construction: Construction operations / Project & financial workspace (Sole Developer · Live Production)
-  - OWSI Giveaways: Verified campaign platform / Live raffle & giveaway engine (Sole Developer · Live Production)
-  - OWSI Notebook: Interior design workspace / Collaborative canvas & client OS (Core Contributor · Live Production)
-  - Avenor: AI career platform / Modular monolith
+  - Gemstone Construction: Construction operations / Project & financial workspace (Lead Developer · Live Production)
+  - OWSI Giveaways: Verified campaign platform / Live raffle & giveaway engine (Lead Developer · Live Production)
+  - OWSI Notebook: Interior design workspace / Collaborative canvas & client OS (Contributor (2-Dev Team) · Live Production), listing only features Arjay built
+  - Grace: AI sales assistant / WordPress & WooCommerce plugin (Lead Developer · Live Production), with Skyler Berry's quote
 - **Project-content rules:**
   - Use real README-level project summaries when available.
   - Keep homepage project cards concise and outcome-focused.
